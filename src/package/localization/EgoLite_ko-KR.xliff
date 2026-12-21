@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2">
+  <file original="$EgoLite___@general" source-language="en-US" target-language="ko-KR" datatype="plaintext">
+    <header>
+      <generator>LogiPluginService 6.5.0.3860</generator>
+    </header>
+    <body>
+      <group id="@general">
+        <trans-unit id="$EgoLite___General___ResetDisplayNameTemplate" translate="yes">
+          <source>Reset %</source>
+          <target state="final">% 재설정</target>
+        </trans-unit>
+      </group>
+      <group id="@modes">
+        <trans-unit id="$EgoLite___ModeName___main" translate="yes">
+          <source>Main</source>
+          <target state="final">기본</target>
+        </trans-unit>
+      </group>
+      <group id="@resources" />
+    </body>
+  </file>
+  <file original="$EgoLite___main" source-language="en-US" target-language="ko-KR" datatype="plaintext">
+    <body>
+      <group id="@commands">
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.BookmarkTabCommand" translate="yes">
+          <source>Bookmark Tab</source>
+          <target state="final">현재 탭 북마크</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.BookmarkTabCommand###description" translate="yes">
+          <source>Bookmark the current tab</source>
+          <target state="final">현재 탭을 북마크에 추가해요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.ToggleBookmarksBarCommand" translate="yes">
+          <source>Bookmarks Bar</source>
+          <target state="final">북마크바</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.ToggleBookmarksBarCommand###description" translate="yes">
+          <source>Show or hide the bookmarks bar</source>
+          <target state="final">북마크바를 표시하거나 숨겨요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.BookmarkManagerCommand" translate="yes">
+          <source>Bookmark Manager</source>
+          <target state="final">북마크 관리자</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.BookmarkManagerCommand###description" translate="yes">
+          <source>Open the bookmark manager</source>
+          <target state="final">북마크 관리자를 열어요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.HistoryCommand" translate="yes">
+          <source>History</source>
+          <target state="final">방문 기록</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.HistoryCommand###description" translate="yes">
+          <source>Show the browsing history</source>
+          <target state="final">방문 기록을 보여줘요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.DownloadsCommand" translate="yes">
+          <source>Downloads</source>
+          <target state="final">다운로드</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.DownloadsCommand###description" translate="yes">
+          <source>Show the downloads</source>
+          <target state="final">다운로드 목록을 보여줘요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.ClearBrowsingDataCommand" translate="yes">
+          <source>Clear Browsing Data</source>
+          <target state="final">인터넷 사용 기록 삭제</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.ClearBrowsingDataCommand###description" translate="yes">
+          <source>Open the dialog that clears browsing data</source>
+          <target state="final">인터넷 사용 기록 삭제 창을 열어요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.BackCommand" translate="yes">
+          <source>Back</source>
+          <target state="final">뒤로</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.BackCommand###description" translate="yes">
+          <source>Go to the previous page</source>
+          <target state="final">이전 페이지로 이동해요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.ForwardCommand" translate="yes">
+          <source>Forward</source>
+          <target state="final">앞으로</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.ForwardCommand###description" translate="yes">
+          <source>Go to the next page</source>
+          <target state="final">다음 페이지로 이동해요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.ReloadCommand" translate="yes">
+          <source>Reload</source>
+          <target state="final">새로고침</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.ReloadCommand###description" translate="yes">
+          <source>Reload the page</source>
+          <target state="final">페이지를 새로고침해요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.HardReloadCommand" translate="yes">
+          <source>Hard Reload</source>
+          <target state="final">강력 새로고침</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.HardReloadCommand###description" translate="yes">
+          <source>Reload the page, ignoring the cache</source>
+          <target state="final">캐시를 무시하고 페이지를 새로고침해요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.FocusAddressBarCommand" translate="yes">
+          <source>Focus Address Bar</source>
+          <target state="final">주소창으로 이동</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.FocusAddressBarCommand###description" translate="yes">
+          <source>Move the cursor to the address bar</source>
+          <target state="final">커서를 주소창으로 옮겨요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.FindInPageCommand" translate="yes">
+          <source>Find in Page</source>
+          <target state="final">페이지에서 찾기</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.FindInPageCommand###description" translate="yes">
+          <source>Search for text on the page</source>
+          <target state="final">페이지에서 텍스트를 찾아요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.PrintPageCommand" translate="yes">
+          <source>Print Page</source>
+          <target state="final">페이지 인쇄</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.PrintPageCommand###description" translate="yes">
+          <source>Print the page</source>
+          <target state="final">페이지를 인쇄해요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.SavePageCommand" translate="yes">
+          <source>Save Page</source>
+          <target state="final">페이지 저장</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.SavePageCommand###description" translate="yes">
+          <source>Save the page as a file</source>
+          <target state="final">페이지를 파일로 저장해요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.ZoomInCommand" translate="yes">
+          <source>Zoom In</source>
+          <target state="final">확대</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.ZoomInCommand###description" translate="yes">
+          <source>Make the page larger</source>
+          <target state="final">페이지를 확대해요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.ZoomOutCommand" translate="yes">
+          <source>Zoom Out</source>
+          <target state="final">축소</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.ZoomOutCommand###description" translate="yes">
+          <source>Make the page smaller</source>
+          <target state="final">페이지를 축소해요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.ResetZoomCommand" translate="yes">
+          <source>Reset Zoom</source>
+          <target state="final">실제 크기</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.ResetZoomCommand###description" translate="yes">
+          <source>Show the page at its actual size</source>
+          <target state="final">페이지를 실제 크기로 보여줘요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.ToggleFullScreenCommand" translate="yes">
+          <source>Full Screen</source>
+          <target state="final">전체화면</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.ToggleFullScreenCommand###description" translate="yes">
+          <source>Enter or leave full screen</source>
+          <target state="final">전체화면을 켜거나 꺼요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.NewTabCommand" translate="yes">
+          <source>New Tab</source>
+          <target state="final">새 탭</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.NewTabCommand###description" translate="yes">
+          <source>Open a new tab</source>
+          <target state="final">새 탭을 열어요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.CloseTabCommand" translate="yes">
+          <source>Close Tab</source>
+          <target state="final">탭 닫기</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.CloseTabCommand###description" translate="yes">
+          <source>Close the current tab</source>
+          <target state="final">현재 탭을 닫아요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.ReopenClosedTabCommand" translate="yes">
+          <source>Reopen Closed Tab</source>
+          <target state="final">닫은 탭 다시 열기</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.ReopenClosedTabCommand###description" translate="yes">
+          <source>Reopen the last closed tab</source>
+          <target state="final">마지막으로 닫은 탭을 다시 열어요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.NextTabCommand" translate="yes">
+          <source>Next Tab</source>
+          <target state="final">다음 탭</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.NextTabCommand###description" translate="yes">
+          <source>Switch to the next tab</source>
+          <target state="final">다음 탭으로 전환해요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.PreviousTabCommand" translate="yes">
+          <source>Previous Tab</source>
+          <target state="final">이전 탭</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.PreviousTabCommand###description" translate="yes">
+          <source>Switch to the previous tab</source>
+          <target state="final">이전 탭으로 전환해요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.NewWindowCommand" translate="yes">
+          <source>New Window</source>
+          <target state="final">새 창</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.NewWindowCommand###description" translate="yes">
+          <source>Open a new window</source>
+          <target state="final">새 창을 열어요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.NewIncognitoWindowCommand" translate="yes">
+          <source>New Incognito Window</source>
+          <target state="final">새 시크릿 창</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.NewIncognitoWindowCommand###description" translate="yes">
+          <source>Open a new incognito window</source>
+          <target state="final">새 시크릿 창을 열어요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.DeveloperToolsCommand" translate="yes">
+          <source>Developer Tools</source>
+          <target state="final">개발자 도구</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.DeveloperToolsCommand###description" translate="yes">
+          <source>Open or close the developer tools</source>
+          <target state="final">개발자 도구를 열거나 닫아요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.JavaScriptConsoleCommand" translate="yes">
+          <source>JavaScript Console</source>
+          <target state="final">자바스크립트 콘솔</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.JavaScriptConsoleCommand###description" translate="yes">
+          <source>Open the JavaScript console</source>
+          <target state="final">자바스크립트 콘솔을 열어요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.ViewSourceCommand" translate="yes">
+          <source>View Source</source>
+          <target state="final">페이지 소스 보기</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.ViewSourceCommand###description" translate="yes">
+          <source>Show the source of the page</source>
+          <target state="final">페이지 소스를 보여줘요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.SettingsCommand" translate="yes">
+          <source>Settings</source>
+          <target state="final">설정</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.SettingsCommand###description" translate="yes">
+          <source>Open the browser settings</source>
+          <target state="final">브라우저 설정을 열어요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___ResetLoupedeck.EgoLitePlugin.ZoomAdjustment###description" translate="yes">
+          <source>Zoom the page in or out; press to reset</source>
+          <target state="final">페이지를 확대하거나 축소해요. 누르면 실제 크기로 돌아가요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___OpenUrl" translate="yes">
+          <source>Open URL</source>
+          <target state="final">URL 열기</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___OpenUrl###description" translate="yes">
+          <source>Open a web address in a new tab</source>
+          <target state="final">웹 주소를 새 탭에서 열어요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___#DynamicFolder" translate="yes">
+          <source>Dynamic Folder</source>
+          <target state="final">동적 폴더</target>
+        </trans-unit>
+      </group>
+      <group id="@adjustments">
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.ZoomAdjustment" translate="yes">
+          <source>Zoom</source>
+          <target state="final">확대/축소</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.SwitchTabAdjustment" translate="yes">
+          <source>Switch Tab</source>
+          <target state="final">탭 전환</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.SwitchTabAdjustment###description" translate="yes">
+          <source>Move through the open tabs</source>
+          <target state="final">열린 탭 사이를 이동해요</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.HistoryAdjustment" translate="yes">
+          <source>Back and Forward</source>
+          <target state="final">뒤로/앞으로</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___Loupedeck.EgoLitePlugin.HistoryAdjustment###description" translate="yes">
+          <source>Move through the history of the tab</source>
+          <target state="final">탭의 방문 기록을 앞뒤로 이동해요</target>
+        </trans-unit>
+      </group>
+      <group id="@groups">
+        <trans-unit id="$EgoLite___GroupName___FC9F96C2B89D31710015" translate="yes">
+          <source>Bookmarks and History</source>
+          <target state="final">북마크 및 방문 기록</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___GroupName___5E2E54F5BE5F70B3000A" translate="yes">
+          <source>Navigation</source>
+          <target state="final">탐색</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___GroupName___DDC2E6069D95E4780004" translate="yes">
+          <source>Page</source>
+          <target state="final">페이지</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___GroupName___F34A6AE89C577BCF0010" translate="yes">
+          <source>Tabs and Windows</source>
+          <target state="final">탭 및 창</target>
+        </trans-unit>
+        <trans-unit id="$EgoLite___GroupName___92160E1CDDF65C8E0005" translate="yes">
+          <source>Tools</source>
+          <target state="final">도구</target>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>

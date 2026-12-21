@@ -96,8 +96,21 @@ mise exec -- dotnet logiplugintool verify ./EgoLite_1_0_0.lplug4
 - `src/Actions` — the actions, grouped by category. `ShortcutCommand` is the base class for an
   action that sends one keyboard shortcut.
 - `src/Helpers` — starting ego lite and reading its profile list.
-- `src/package` — files copied into the plugin package: metadata, action icons, translations.
+- `src/package` — files copied into the plugin package: metadata, action icons, the Korean
+  translation.
 - `assets/plugin-icon.svg` — source of `src/package/metadata/Icon256x256.png`.
+- `assets/action-icons` — the action icons as line drawings. Options+ fills every shape of an
+  icon, so the package holds filled outlines made from them:
+
+  ```sh
+  mise exec -- dotnet run tools/outline-icons.cs -- assets/action-icons src/package/actionicons
+  ```
+
+- `local/Icon256x256.png` — optional and not in the repository. When the file exists, a Debug
+  build shows it as the plugin icon on your own computer. A Release build never uses it.
+
+Logi Plugin Service asks for approval again whenever the content of an unverified plugin
+changes, so expect to approve the plugin after each build that changes it.
 
 ## Privacy
 

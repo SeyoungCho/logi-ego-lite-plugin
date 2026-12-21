@@ -400,3 +400,6 @@ FodyWeavers.xsd
 .DS_Store
 # Plugin packages
 *.lplug4
+
+# Files used only on this computer (see README)
+/local/

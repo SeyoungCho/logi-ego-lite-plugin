@@ -38,6 +38,10 @@
       <ActionSymbolFiles Include="package\actionicons\*.svg" />
     </ItemGroup>
     <Copy SourceFiles="@(ActionSymbolFiles)" DestinationFolder="$(OutputPath)..\actionsymbols\" />
+    <!-- A Debug build shows local\Icon256x256.png as the plugin icon when that file exists.
+         The folder is not in the repository, and a Release build never uses it. -->
+    <Copy Condition="'$(Configuration)' == 'Debug' And Exists('$(MSBuildThisFileDirectory)..\local\Icon256x256.png')"
+          SourceFiles="$(MSBuildThisFileDirectory)..\local\Icon256x256.png" DestinationFolder="$(OutputPath)..\metadata\" />
     <Message Text="✅ Package files copied to $(OutputPath)..\" Importance="High" />
   </Target>
 
