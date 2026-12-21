@@ -1,0 +1,40 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build (Debug)",
+      "type": "shell",
+      "command": "mise exec -- dotnet build -c Debug",
+      "group": "build",
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "Build (Release)",
+      "type": "shell",
+      "command": "mise exec -- dotnet build -c Release",
+      "group": "build",
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "Package Plugin",
+      "type": "shell",
+      "command": "mise exec -- dotnet logiplugintool pack ./bin/Release ./EgoLite_1_0_0.lplug4",
+      "group": "none",
+      "problemMatcher": []
+    },
+    {
+      "label": "Install Plugin",
+      "type": "shell",
+      "command": "mise exec -- dotnet logiplugintool install ./EgoLite_1_0_0.lplug4",
+      "group": "none",
+      "problemMatcher": []
+    },
+    {
+      "label": "Uninstall Plugin",
+      "type": "shell",
+      "command": "mise exec -- dotnet logiplugintool uninstall EgoLite",
+      "group": "none",
+      "problemMatcher": []
+    }
+  ]
+}
